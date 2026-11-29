@@ -51,7 +51,7 @@ This project follows the Medallion Architecture, consisting of three major layer
 
 ### ETL Pipeline
 
-![ETL Pipeline Architecture](Dashboard/ETL_pipeline.png)
+![ETL Pipeline Architecture](Dashboard/ETL_Pipeline.png)
 
 ### 🥉 Bronze Layer – Raw Data Ingestion
 
